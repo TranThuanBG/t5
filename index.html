@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THỐNG KÊ (BY: TRẦN THUẦN)</title>
+    <link rel="stylesheet" href="thuan.css">
+</head>
+
+<body>
+
+    <!-- Nút mở popup -->
+    <button class="open-popup" onclick="openPopup()">
+            <span>=> ĐIỀN THÔNG TIN</span>
+        </button>
+
+    <!-- Popup -->
+    <div id="SECTION_POPUP">
+        <div class="ladi-popup">
+            <!-- Nút đóng -->
+            <div class="close-popup" onclick="closePopup()">&times;</div>
+
+            <!-- Form -->
+            <form class="ladi-form" method="post">
+                <div class="ladi-form-caption">
+                    <h3>THỐNG KÊ THÔNG TIN MỜI CƯỚI</h3>
+                </div>
+
+                <!-- MÃ THẺ -->
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item10" class="ladi-form-control" placeholder="Họ & tên của bạn là?" required>
+                </div>
+
+                <!-- Xác nhận tham dự -->
+                <div class="ladi-form-item-container">
+                    <select name="form_item11" class="ladi-form-control" required>
+                            <option value disabled selected>QUAN HỆ</option>
+                            <option value="CTY">CTY</option>
+                            <option value="ĐỒNG NIÊN">ĐỒNG NIÊN</option>
+                            <option value="KHÁC">KHÁC</option>
+                        </select>
+                </div>
+
+                <!-- SĐT -->
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item12" class="ladi-form-control" placeholder="QUAN HỆ CHI TIẾT">
+                </div>
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item13" class="ladi-form-control" placeholder="GHI CHÚ">
+                </div>
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item14" class="ladi-form-control" placeholder="Số điện  thoại của bạn là?">
+                </div>
+                <div class="ladi-form-item-container">
+                    <select name="form_item15" class="ladi-form-control" required>
+                            <option value disabled selected>PHƯƠNG THỨC MỜI</option>
+                            <option value="THIỆP GIẤY">THIỆP GIẤY</option>
+                            <option value="THIỆP ONLINE">THIỆP ONLINE</option>
+                            <option value="THIỆP GIẤY + THIỆP ONLINE">THIỆP GIẤY + THIỆP ONLINE</option>
+                        </select>
+                </div>
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item16" class="ladi-form-control" placeholder="...">
+                </div>
+                <div class="ladi-form-item-container">
+                    <input type="text" name="form_item17" class="ladi-form-control" placeholder="...">
+                </div>
+
+                <!-- Xác nhận tham dự
+                <div class="ladi-form-item-container">
+                    <select name="form_item18" class="ladi-form-control" required>
+                            <option value disabled selected>Bạn có tham dự
+                                không?</option>
+                            <option value="Có thể tham dự">Có thể tham
+                                dự!</option>
+                            <option value="Không thể tham dự">Không thể tham
+                                dự!</option>
+                        </select>
+                </div> -->
+
+                <!-- Nút gửi -->
+                <button type="submit" class="ladi-button">GỬI NGAY</button>
+            </form>
+        </div>
+    </div>
+
+
+
+    <script src="thuan.js"></script>
+</body>
+
+</html>
